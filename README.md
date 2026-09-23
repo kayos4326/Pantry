@@ -71,12 +71,3 @@ The Xcode project is already included. If you have XcodeGen installed, you can r
 ```sh
 xcodegen generate
 ```
-
-## Before a demo or release
-
-1. Pull `main` and confirm there are no uncommitted changes.
-2. Run the full test suite, then run it once more with the live API checks enabled.
-3. Open the normal app, save a recipe, add it to the planner, fully close the app, and reopen it to confirm the data remains.
-4. After loading a few recipes, turn off the network and reopen a saved and a recent recipe.
-5. Check Browse, Search, Saved, Recipe Detail, and Meal Planner on the presentation simulator or device.
-6. For a release build, select a signing team and use **Product > Archive** in Xcode.
